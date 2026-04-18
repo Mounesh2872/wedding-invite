@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="kn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagyashree & Mounesh | Modern Wedding Invitation</title>
+
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anek+Kannada:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500&family=Pinyon+Script&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Modern Sage Green & Gold Theme */
+            --primary: #879b88;
+            /* Sage green */
+            --primary-dark: #5a6b5b;
+            /* Dark sage */
+            --accent: #d4af37;
+            /* Soft gold */
+            --bg-main: #fcfbf9;
+            /* Off white / Ivory */
+            --bg-sec: #f2f4f1;
+            /* Very light green-gray */
+            --text-dark: #2c332d;
+            /* Deep green-black */
+            --text-light: #6b756c;
+            /* Muted gray-green */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            line-height: 1.8;
+        }
+
+        /* Typography */
+        h1,
+        h2,
+        h3,
+        .serif-font {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 400;
+        }
+
+        .kannada-font {
+            font-family: 'Anek Kannada', sans-serif;
+        }
+
+        .script-font {
+            font-family: 'Pinyon Script', cursive;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-main);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+
+        /* --- Welcome Overlay (Glassmorphism) --- */
+        #welcome-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-image: url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), visibility 1.2s;
+        }
+
+        .overlay-glass {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(252, 251, 249, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .welcome-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding: 3rem 2rem;
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            max-width: 90%;
+            width: 450px;
+            transform: translateY(0);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .btn-open {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            transition: all 0.4s ease;
+            margin-top: 30px;
+            box-shadow: 0 10px 20px rgba(135, 155, 136, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-open:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 25px rgba(135, 155, 136, 0.4);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            background-color: var(--bg-main);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.15;
+            z-index: 0;
+            animation: zoomInOut 20s infinite alternate linear;
+        }
+
+        @keyframes zoomInOut {
+            0% {
+                transform: scale(1);
+            }
+
+            100% {
+                transform: scale(1.1);
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+        }
+
+        .hero-subtitle {
+            font-size: 0.85rem;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: var(--primary-dark);
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .hero-title {
+            font-size: 5rem;
+            color: var(--text-dark);
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero-title span {
+            font-family: 'Pinyon Script', cursive;
+            color: var(--accent);
+            font-size: 4rem;
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        .kannada-names {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+
+        .date-badge {
+            display: inline-block;
+            border: 1px solid var(--accent);
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(5px);
+        }
+
+        /* --- Floating Music Player --- */
+        #music-btn {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background-color: white;
+            color: var(--primary);
+            border: 1px solid rgba(135, 155, 136, 0.3);
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        #music-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .playing-anim {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 1px solid var(--primary);
+            animation: ripple 2s infinite ease-out;
+        }
+
+        @keyframes ripple {
+            0% {
+                transform: scale(1);
+                opacity: 0.8;
+            }
+
+            100% {
+                transform: scale(1.6);
+                opacity: 0;
+            }
+        }
+
+        /* --- Sections --- */
+        .section {
+            padding: 100px 20px;
+            position: relative;
+        }
+
+        .section-bg {
+            background-color: var(--bg-sec);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle-kn {
+            font-size: 1.4rem;
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .leaf-divider {
+            width: 60px;
+            height: auto;
+            margin: 20px auto;
+            opacity: 0.6;
+        }
+
+        /* --- Couple Details (Modern Cards) --- */
+        .couple-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            justify-content: center;
+            position: relative;
+        }
+
+        /* Modern thin connector line between cards on desktop */
+        .couple-wrapper::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 1px;
+            height: 70%;
+            background: linear-gradient(to bottom, transparent, var(--accent), transparent);
+        }
+
+        @media (max-width: 900px) {
+            .couple-wrapper::after {
+                display: none;
+            }
+        }
+
+        .person-card {
+            flex: 1;
+            min-width: 320px;
+            background: white;
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.03);
+            transition: transform 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .person-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+        }
+
+        .avatar-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: var(--bg-sec);
+            margin: 0 auto 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5rem;
+            color: var(--primary);
+            border: 1px dashed var(--accent);
+        }
+
+        .name-en {
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+
+        .name-kn {
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .edu-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            background: var(--bg-sec);
+            border-radius: 30px;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            color: var(--text-light);
+            margin-bottom: 25px;
+        }
+
+        .parent-info {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            line-height: 1.8;
+            border-top: 1px solid #eee;
+            padding-top: 25px;
+        }
+
+        /* --- Event Details (Glass/Minimal) --- */
+        .event-box {
+            background: white;
+            border-radius: 20px;
+            padding: 60px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .event-box::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: 20px;
+            bottom: 20px;
+            border: 1px solid rgba(135, 155, 136, 0.2);
+            border-radius: 10px;
+            pointer-events: none;
+        }
+
+        .event-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 25px;
+        }
+
+        .event-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--bg-sec);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+
+        .event-text h4 {
+            font-size: 1.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .event-text p {
+            font-size: 1.3rem;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+
+        .event-text .sub-text {
+            font-size: 1rem;
+            color: var(--text-light);
+        }
+
+        /* --- Saptapadi (Modern Masonry/Grid) --- */
+        .vows-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .vow-modern {
+            background: transparent;
+            padding: 30px;
+            border: 1px solid rgba(135, 155, 136, 0.2);
+            border-radius: 15px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .vow-modern:hover {
+            background: white;
+            border-color: transparent;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .vow-num-bg {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 4rem;
+            font-family: 'Cormorant Garamond', serif;
+            color: rgba(212, 175, 55, 0.1);
+            /* Gold very transparent */
+            font-weight: 600;
+            line-height: 1;
+            z-index: 0;
+        }
+
+        .vow-content {
+            position: relative;
+            z-index: 1;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .vow-content::before {
+            content: '✿';
+            color: var(--primary);
+            font-size: 0.8rem;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        /* --- Memories --- */
+        .memory-section {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .memory-title {
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            margin-bottom: 25px;
+        }
+
+        .names-list {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            line-height: 2.2;
+        }
+
+        /* --- Footer --- */
+        .modern-footer {
+            background-color: var(--text-dark);
+            color: white;
+            text-align: center;
+            padding: 80px 20px 40px;
+            position: relative;
+        }
+
+        .footer-blessings {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+            color: var(--accent);
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-blessings span {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-blessings span::before {
+            content: '';
+            width: 5px;
+            height: 5px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .inviters {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 600px;
+            margin: 0 auto 40px;
+            line-height: 2;
+        }
+
+        .made-with {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            color: rgba(255, 255, 255, 0.4);
+            text-transform: uppercase;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 3.5rem;
+            }
+
+            .hero-title span {
+                font-size: 3rem;
+                display: block;
+                margin: 10px 0;
+            }
+
+            .kannada-names {
+                font-size: 1.6rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .event-box {
+                padding: 40px 20px;
+            }
+
+            .event-row {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Soft Ambient Wedding Music -->
+    <audio id="bg-music" loop>
+        <!-- A very soft, elegant piano/strings track -->
+        <source
+            src="https://cdn.pixabay.com/download/audio/2022/04/27/audio_67aa80214c.mp3?filename=ambient-piano-amp-strings-10711.mp3"
+            type="audio/mpeg">
+    </audio>
+
+    <!-- Glassmorphism Welcome Overlay -->
+    <div id="welcome-overlay">
+        <div class="overlay-glass"></div>
+        <div class="welcome-content">
+            <h2 class="script-font"
+                style="font-size: 3.5rem; color: var(--primary-dark); margin-bottom: 10px; line-height: 1;">Welcome</h2>
+            <p class="kannada-font" style="color: var(--text-light); font-size: 1.1rem; margin-bottom: 20px;">ತಳವಾರ
+                ಪರಿವಾರದ ಶುಭ ವಿವಾಹ ಆಮಂತ್ರಣ</p>
+            <p style="font-size: 0.85rem; color: #888; margin-bottom: 10px; letter-spacing: 1px;">FOR THE BEST
+                EXPERIENCE, TURN ON AUDIO</p>
+            <button class="btn-open" onclick="openInvitation()">
+                Open Invite <i class="fa-solid fa-angle-right" style="margin-left: 8px;"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Floating Music Toggle -->
+    <div id="music-btn" onclick="toggleMusic()" style="display: none;">
+        <div class="playing-anim" id="music-anim"></div>
+        <i class="fas fa-music"></i>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
+            <div class="hero-subtitle">The Wedding Celebration of</div>
+            <h1 class="hero-title">Mounesh <span>&</span> Bhagyashree</h1>
+            <div class="kannada-font kannada-names">ಮೌನೇಶ್ ಮತ್ತು ಭಾಗ್ಯಶ್ರೀ </div>
+            <div class="date-badge serif-font">07 . 05 . 2026</div>
+        </div>
+    </section>
+
+    <!-- Intro Text Section -->
+    <section class="section">
+        <div class="container text-center">
+            <div data-aos="fade-up">
+                <svg class="leaf-divider" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22c4.97-4.97 8-9.43 8-14a8 8 0 1 0-16 0c0 4.57 3.03 9.03 8 14z"></path>
+                    <path d="M12 22V12"></path>
+                </svg>
+                <h2 class="section-title">The Wedding</h2>
+                <div class="kannada-font section-subtitle-kn">ಶುಭ ವಿವಾಹ</div>
+                <p class="kannada-font"
+                    style="font-size: 1.2rem; color: var(--text-light); max-width: 800px; margin: 30px auto 0; line-height: 2;">
+                    ಶ್ರೀ ತ್ರಯಂಬಕೇಶ್ವರ ಮಹಾಸ್ವಾಮಿಗಳವರ ಕೃಪಾಶೀರ್ವಾದದಿಂದ ಹಾಗೂ ಶ್ರೀ ಕುಲದೇವರ ಹಾಗೂ ಗುರು-ಹಿರಿಯರ ಅನುಗ್ರಹದಿಂದ ಈಗ
+                    ನಮ್ಮ ಮನೆಯಲ್ಲಿ ನಮ್ಮ ಅಕ್ಕನ ಸುಪುತ್ರರ ಲಗ್ನ ನೇಮಿಸಿದ ವಿವರ.
+                </p>
+            </div>
+
+            <!-- Couple Cards -->
+            <div class="couple-wrapper" style="margin-top: 60px;">
+                <!-- Bride -->
+                <div class="person-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-accent"></div>
+                    <div class="avatar-circle"><i class="fa-solid fa-ring"></i></div>
+                    <h3 class="name-en">Bhagyashree</h3>
+                    <div class="kannada-font name-kn">ಚಿ|| ಸೌ|| ಕಾಂ|| ಭಾಗ್ಯಶ್ರೀ</div>
+                    <div class="edu-badge">B.Sc, B.Ed</div>
+                    <div class="kannada-font parent-info">
+                        ಶ್ರೀಮತಿ ಲಕ್ಷ್ಮಿ ಹಾಗೂ ಶ್ರೀ ರಾಮಚಂದ್ರಪ್ಪ ದೇ. ಹತ್ತರ<br>
+                        (ಸಾ|| ಸಿಂದಗಿ) ಅವರ ಪ್ರೀತಿಯ ಸುಪುತ್ರಿ
+                    </div>
+                </div>
+
+                <!-- Groom -->
+                <div class="person-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-accent"></div>
+                    <div class="avatar-circle"><i class="fa-solid fa-gem"></i></div>
+                    <h3 class="name-en">Mounesh</h3>
+                    <div class="kannada-font name-kn">ಜ್ಞಾ|| ಮೌನೇಶ್</div>
+                    <div class="edu-badge">Software Engineer, Bangalore</div>
+                    <div class="kannada-font parent-info">
+                        ಶ್ರೀಮತಿ ಕಾಂಚನಾ ಹಾಗೂ ಶ್ರೀ ಈಶ್ವರ ಯ. ಹತ್ತರ<br>
+                        (ಸಾ|| ದೇವರಹಿಪ್ಪರಗಿ) ಅವರ ಸುಪುತ್ರರು
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section class="section section-bg">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">When & Where</h2>
+                <div class="kannada-font section-subtitle-kn">ಮುಹೂರ್ತ ಮತ್ತು ಸ್ಥಳ</div>
+            </div>
+
+            <div class="event-box" data-aos="fade-up" data-aos-delay="200">
+                <div class="event-row">
+                    <div class="event-icon"><i class="fa-regular fa-calendar"></i></div>
+                    <div class="event-text kannada-font">
+                        <h4 class="serif-font">Date & Time</h4>
+                        <p>ಗುರುವಾರ, 07 ಮೇ 2026</p>
+                        <p class="sub-text">ಮಧ್ಯಾಹ್ನ 12:23 ನಿಮಿಷಕ್ಕೆ ಸಲ್ಲುವ ಅಭಿಜಿತ್ ಲಗ್ನದ ಶುಭ ಮುಹೂರ್ತದಲ್ಲಿ</p>
+                    </div>
+                </div>
+
+                <hr style="border: 0; border-top: 1px dashed rgba(135, 155, 136, 0.3);">
+
+                <div class="event-row">
+                    <div class="event-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="event-text kannada-font">
+                        <h4 class="serif-font">Venue</h4>
+                        <p>ನವಮಿ ಫಂಕ್ಷನ್ ಹಾಲ್</p>
+                        <p class="sub-text">ಜಯಪುರ ರೋಡ್ ಇಂಡಿ, ಜಿ|| ವಿಜಯಪುರ</p>
+                    </div>
+                </div>
+
+                <hr style="border: 0; border-top: 1px dashed rgba(135, 155, 136, 0.3);">
+
+                <div class="event-row">
+                    <div class="event-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <div class="event-text kannada-font">
+                        <h4 class="serif-font">Dining</h4>
+                        <p>ಪ್ರೀತಿಯ ಭೋಜನ</p>
+                        <p class="sub-text">ಆರತಿಯ ನಂತರ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Saptapadi (Seven Vows) -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">ಸಪ್ತಪದಿ</h2>
+                <div class="serif-font" style="font-size: 1.5rem; color: var(--primary);">The Seven Sacred Vows</div>
+            </div>
+
+            <div class="vows-container kannada-font">
+                <div class="vow-modern" data-aos="fade-up" data-aos-delay="100">
+                    <div class="vow-num-bg">1</div>
+                    <div class="vow-content">ನಾವು ಸದಾ ಕಷ್ಟ ಸುಖಗಳಲ್ಲಿ ಒಂದಾಗಿರೋಣ.</div>
+                </div>
+                <div class="vow-modern" data-aos="fade-up" data-aos-delay="200">
+                    <div class="vow-num-bg">2</div>
+                    <div class="vow-content">ಪ್ರೀತಿ ವಿಶ್ವಾಸಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳೋಣ.</div>
+                </div>
+                <div class="vow-modern" data-aos="fade-up" data-aos-delay="300">
+                    <div class="vow-num-bg">3</div>
+                    <div class="vow-content">ಎಲ್ಲರ ಜೊತೆ ಸಂತೃಪ್ತಿ ಹಾಗೂ ಸಮ್ಮಾನದಿಂದ ಬದುಕೋಣ.</div>
+                </div>
+                <div class="vow-modern" data-aos="fade-up" data-aos-delay="400">
+                    <div class="vow-num-bg">4</div>
+                    <div class="vow-content">ಯಾವುದೇ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿಯೂ ಒಬ್ಬರಿಗೊಬ್ಬರು ನಿಷ್ಠೆ ಹಾಗೂ ಸಹಕಾರದಿಂದ ಇರೋಣ.</div>
+                </div>
+                <div class="vow-modern" data-aos="fade-up" data-aos-delay="500">
+                    <div class="vow-num-bg">5</div>
+                    <div class="vow-content">ಯಾವಾಗಲೂ ಕುಟುಂಬದ ಸಮೃದ್ಧಿ ಕಾಪಾಡಿಕೊಂಡು ಬರೋಣ.</div>
+                </div>
+                <div class="vow-modern" data-aos="fade-up" data-aos-delay="600">
+                    <div class="vow-num-bg">6</div>
+                    <div class="vow-content">ನಮ್ಮ ಪ್ರೇಮ ಶೋಭಿಸಲು ನಿರಂತರ ಲಕ್ಷ್ಯ ವಹಿಸೋಣ.</div>
+                </div>
+                <div class="vow-modern" data-aos="fade-up" data-aos-delay="700">
+                    <div class="vow-num-bg">7</div>
+                    <div class="vow-content">ಕುಟುಂಬದ ಧಾರ್ಮಿಕ ಕಾರ್ಯಗಳನ್ನು ಉನ್ನತಮಟ್ಟದಿಂದ ಹಾಗೂ ಶ್ರದ್ಧೆಯಿಂದ ನಿರ್ವಹಿಸಿಕೊಂಡು
+                        ಬರೋಣ.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories -->
+    <section class="section section-bg">
+        <div class="container memory-section" data-aos="zoom-in">
+            <svg class="leaf-divider" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1"
+                stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;">
+                <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z">
+                </path>
+                <path d="M12 6v6l4 2"></path>
+            </svg>
+            <h3 class="kannada-font memory-title">ನಮ್ಮ ಆನಂದರ ಮಧುರ ನೆನಪಿನ ಜತೆ...</h3>
+            <div class="kannada-font names-list">
+                ವಿನೋದ, ಶಿವ, ಗಿರೀಶ್, ಮಲ್ಲಿಕಾರ್ಜುನ, ಸಹನಾ, ಸೌಮ್ಯ, ಬಿಂದು, ಮಣಿಕಂಠ, ರಾಜ್<br>
+                ಕಾವೇರಿ, ಆಶಾ, ಐಶ್ವರ್ಯ, ಅನಸೂಯ, ಐಶ್ವರ್ಯ, ಮಲ್ಲಿಕಾರ್ಜುನ, ಪ್ರಣಮ, ಶಾಂತನು, ಅರುಂಧತಿ
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Footer -->
+    <footer class="modern-footer kannada-font">
+        <div class="container">
+            <div class="footer-blessings" data-aos="fade-up">
+                <span>|| ಶ್ರೀ ಕಾಳಿಕಾದೇವಿ ಪ್ರಸನ್ನ ||</span>
+                <span>|| ಶ್ರೀ ಮೌನೇಶ್ವರ ಪ್ರಸನ್ನ ||</span>
+                <span>|| ಶ್ರೀ ಗಜಾನನ ಪ್ರಸನ್ನ ||</span>
+            </div>
+
+            <div class="inviters" data-aos="fade-up" data-aos-delay="100">
+                <p style="margin-bottom: 10px; font-weight: 500; color: white;">ತಮ್ಮ ಆಗಮನಾಭಿಲಾಷಿಗಳು:</p>
+                <p>ಶ್ರೀ ಶರಣಪ್ಪ ಯ. ಹತ್ತರ, ಸೌ|| ಗಂಗಾಬಾಯಿ ಶೇ. ಹತ್ತರ</p>
+                <p style="font-size: 0.95rem; margin-top: 15px; opacity: 0.6;">ಸಮಸ್ತ ಹತ್ತರ, ಬಡಿಗೇರ, ಸುತಾರ ಬಂಧುಗಳು ಹಾಗೂ
+                    ಆತ್ಮೀಯರು.</p>
+            </div>
+
+            <div class="made-with">
+                DESIGNED WITH LOVE FOR THE SPECIAL DAY
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS for Animations -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+
+        const audio = document.getElementById("bg-music");
+        const musicBtn = document.getElementById("music-btn");
+        const musicIcon = musicBtn.querySelector("i");
+        const musicAnim = document.getElementById("music-anim");
+        let isPlaying = false;
+
+        function openInvitation() {
+            // Hide overlay gracefully
+            const overlay = document.getElementById("welcome-overlay");
+            overlay.style.opacity = "0";
+
+            setTimeout(() => {
+                overlay.style.visibility = "hidden";
+                document.body.style.overflowY = "auto";
+                // Show music button
+                musicBtn.style.display = "flex";
+                musicBtn.style.opacity = "0";
+                setTimeout(() => { musicBtn.style.opacity = "1"; }, 100);
+            }, 1200);
+
+            // Play music (using a softer ambient track now)
+            audio.volume = 0.4;
+            audio.play().then(() => {
+                isPlaying = true;
+                updateMusicUI();
+            }).catch(e => console.log("Autoplay blocked. User can start manually via floating button."));
+        }
+
+        function toggleMusic() {
+            if (isPlaying) {
+                audio.pause();
+                isPlaying = false;
+            } else {
+                audio.play();
+                isPlaying = true;
+            }
+            updateMusicUI();
+        }
+
+        function updateMusicUI() {
+            if (isPlaying) {
+                musicIcon.className = "fas fa-music";
+                musicIcon.style.color = "var(--primary)";
+                musicAnim.style.display = "block";
+            } else {
+                musicIcon.className = "fas fa-volume-xmark";
+                musicIcon.style.color = "var(--text-light)";
+                musicAnim.style.display = "none";
+            }
+        }
+
+        // Lock scroll initially
+        document.body.style.overflowY = "hidden";
+    </script>
+</body>
+
+</html>
